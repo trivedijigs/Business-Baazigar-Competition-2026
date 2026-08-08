@@ -1,0 +1,6 @@
+{
+  "name": "Vadodara District Entrepreneurship ERP",
+  "description": "Vadodara District level Entrepreneurship & Field Competition 2026 ERP with Custom Templates & Gamification Engine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
